@@ -99,7 +99,7 @@ cv.addEventListener('pointermove',e=>{
 cv.addEventListener('wheel',e=>{e.preventDefault();rad=Math.min(40,Math.max(8,rad+e.deltaY*.02))},{passive:false});
 function resize(){R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}
 addEventListener('resize',resize);resize();
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const reduce=false;
 let t=0;
 function loop(){
  requestAnimationFrame(loop);
